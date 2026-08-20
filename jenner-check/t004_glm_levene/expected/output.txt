@@ -1,0 +1,52 @@
+                                             Test of "Equality of Variance"
+
+            The GLM Procedure            
+         Class Level Information         
+
+Class       Levels  Values               
+--------  --------  ---------------------
+Status           2  Activated Deactivated
+
+Number of Observations Read        24
+Number of Observations Used        24
+
+                             The GLM Procedure                             
+                         Dependent Variable: sales                         
+
+Source                 DF  Sum of Squares   Mean Square   F Value    Pr > F
+---------------  --------  --------------  ------------  --------  --------
+Model                   1     54476.05630   54476.05630      0.41    0.5276
+Error                  22   2909642.48543  132256.47661                    
+Corrected Total        23   2964118.54173                                  
+
+R-Square  Coeff Var    Root MSE  Sales Mean
+--------  ---------  ----------  ----------
+0.018379   58.39913  363.670836  622.733333
+
+Source          DF    Type I SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Status           1  54476.05630  54476.05630      0.41    0.5276
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+Status           1  54476.05630  54476.05630      0.41    0.5276
+
+         Means for Effect: Status          
+
+Level             Mean    Std Dev         N
+-----------  ---------  ---------  --------
+Activated    555.35625  333.40056         8
+Deactivated  656.42188  376.96604        16
+
+Levene's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   0.1206    0.7317
+
+  Welch's ANOVA   
+
+ F Value    Pr > F
+--------  --------
+  0.4485    0.5127
+

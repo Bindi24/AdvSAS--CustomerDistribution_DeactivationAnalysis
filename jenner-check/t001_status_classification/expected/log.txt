@@ -1,0 +1,36 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA nwf
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote nwf (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Status_ActDeact
+
+
+NOTE: Read 24 rows from nwf.
+NOTE: Wrote Status_ActDeact (24 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Unique Customer Accounts.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Total Number of Activated Accounts.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Total Number of deactivated Accounts.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Classifying customers based on their activation status.
+NOTE: PROC PRINT data=Status_ActDeact
+
+NOTE: PROC PRINT completed: 20 observations printed, 11 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

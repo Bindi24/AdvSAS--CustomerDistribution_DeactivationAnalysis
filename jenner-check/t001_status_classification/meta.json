@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_status_classification",
+  "source_file": "Bindiya_ASP_ Project SAS Codes.sas",
+  "source_blob_sha": "5143089616333699d258c0976744c17b6c5aadc3",
+  "source_commit": "16c9c11c25dfc55f20bf695b4faf7cebb5729f44",
+  "notes": "Loads the fixed-width telecom account extract, classifies each account Activated/Deactivated/Unknown, and reports unique/activated/deactivated account counts via PROC SQL and PROC FREQ."
+}

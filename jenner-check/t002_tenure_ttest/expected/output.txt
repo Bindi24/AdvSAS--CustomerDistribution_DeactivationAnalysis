@@ -1,0 +1,76 @@
+                                            Tenure in days for each account
+
+
+  Obs      Acctno       Actdt     Deactdt  DeactReason  GoodCredit  RatePlan  DealerType  Age  Province      Sales       Status  Tenure
+    1  AC00000TEL  01/01/1999           .                        1         1  DC           35  QC          $283.39  Activated       750
+    2  AC00001TEL  01/02/1999  02/02/2000  VOLU                  1         3  DB           20  ON          $130.56  Deactivated     396
+    3  AC00002TEL  01/03/1999  03/03/2000  INVO                  1         3  DA           63  NS          $515.03  Deactivated     425
+    4  AC00003TEL  01/04/1999           .                        2         3  DB           69  ON          $915.39  Activated       747
+    5  AC00004TEL  01/05/1999  05/05/2000  INVO                  2         2  DB           27  QC        $1,149.51  Deactivated     486
+    6  AC00005TEL  01/06/1999  06/06/2000  NPAY                  1         1  DB           24  BC        $1,020.04  Deactivated     517
+    7  AC00006TEL  01/07/1999           .                        2         1  DC           47  NS          $167.29  Activated       744
+    8  AC00007TEL  01/08/1999  08/08/2000  UPGR                  1         3  DB           71  NS        $1,064.83  Deactivated     578
+    9  AC00008TEL  01/09/1999  09/09/2000  NPAY                  1         3  DA           20  QC          $932.22  Deactivated     609
+   10  AC00009TEL  01/10/1999           .                        1         1  DA           42  BC          $555.02  Activated       741
+   11  AC00010TEL  01/11/1999  02/11/2000  NPAY                  1         2  DB           31  BC          $848.15  Deactivated     396
+   12  AC00011TEL  01/12/1999  03/12/2000  VOLU                  1         3  DC           33  QC          $565.47  Deactivated     425
+   13  AC00012TEL  01/13/1999           .                        2         3  DC           53  QC          $827.84  Activated       738
+   14  AC00013TEL  01/14/1999  05/14/2000  VOLU                  1         1  DB           43  BC           $98.10  Deactivated     486
+   15  AC00014TEL  01/15/1999  06/15/2000  NPAY                  1         3  DB           43  AB          $188.59  Deactivated     517
+   16  AC00015TEL  01/16/1999           .                        1         1  DC           53  NS          $330.04  Activated       735
+   17  AC00016TEL  01/17/1999  08/17/2000  UPGR                  2         2  DA           26  NS          $602.35  Deactivated     578
+   18  AC00017TEL  01/18/1999  09/18/2000  VOLU                  1         1  DC           28  AB          $723.76  Deactivated     609
+   19  AC00018TEL  01/19/1999           .                        2         2  DC           47  NS          $316.67  Activated       732
+   20  AC00019TEL  01/20/1999  02/20/2000  VOLU                  1         3  DC           66  BC          $926.95  Deactivated     396
+
+... 4 more observations (showing 20 of 24)
+
+                                            Tenure in days for each account
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : Tenure
+
+                                 N
+        Status                 Obs              N           Mean        Std Dev        Minimum        Maximum
+        -----------------------------------------------------------------------------------------------------
+        Activated                8              8    739.5000000      7.3484692    729.0000000    750.0000000
+        Deactivated             16             16    490.3750000     75.3771628    396.0000000    609.0000000
+        -----------------------------------------------------------------------------------------------------
+
+                                            Tenure in days for each account
+
+
+  Obs       Status  _TYPE_  _FREQ_            Mean  median  min  max     Q1     Q3          stddev
+    1                    0      24  573.4166666667   547.5  396  750  455.5  733.5  134.5859727385
+    2  Activated         1       8           739.5   739.5  729  750  733.5  745.5    7.3484692283
+    3  Deactivated       1      16         490.375     486  396  609    425  547.5   75.3771627661
+
+                                            Tenure in days for each account
+
+                          The TTEST Procedure                          
+                           Variable:  Tenure                           
+
+Status              N      Mean   Std Dev   Std Err   Minimum   Maximum
+-----------  --------  --------  --------  --------  --------  --------
+Activated           8  739.5000    7.3485    2.5981  729.0000  750.0000
+Deactivated        16  490.3750   75.3772   18.8443  396.0000  609.0000
+Diff (1-2)             249.1250                                        
+
+Status       Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+-----------  -------------  --------  -------------  ----------------  --------  ----------------
+Activated         733.3565  739.5000       745.6435            4.8586    7.3485           14.9561
+Deactivated       450.2093  490.3750       530.5407           55.6815   75.3772          116.6606
+Diff (1-2)        193.1083  249.1250       305.1417           48.2432   62.3785           88.2875
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            22      9.22    <.0001
+Satterthwaite  Unequal        15.6     13.10    <.0001
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F    105.22    <.0001
+

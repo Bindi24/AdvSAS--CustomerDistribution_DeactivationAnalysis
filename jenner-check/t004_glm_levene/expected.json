@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-20T12:29:33.102563+00:00",
+  "_captured_run_id": "r_18d10f53144448bc80252926535e5b96",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (24 lines)",
+    "NOTE: PROC GLM statement used.",
+    "NOTE: Option TITLE changed to Test of \"Equality of Variance\"."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
