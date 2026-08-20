@@ -1,0 +1,36 @@
+                    The CORR Procedure
+                         2 Variables:    Sales   Age
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Sales           24  622.73333  358.99125  $14,945.60  23.83000  1149.51000
+Age             24   42.08333   16.45261  1010.00000  20.00000    71.00000
+   Pearson Correlation Coefficients, N = 24
+          Prob > |r| under H0: Rho=0
+               Sales       Age
+--------  --------  --------
+Sales      1.00000   0.09960
+              .       0.6433
+Age        0.09960   1.00000
+            0.6433      .
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: Sales                                                
+
+Source                 DF  Sum of Squares   Mean Square   F Value    Pr > F
+---------------  --------  --------------  ------------  --------  --------
+Model                   1     29405.88582   29405.88582      0.22    0.6433
+Error                  22   2934712.65592  133396.02981                    
+Corrected Total        23   2964118.54173                                  
+
+Root MSE         365.23421    R-Square            0.0099
+Dependent Mean     622.73333    Adj R-Sq           -0.0351
+Coeff Var         58.65018
+
+                       Parameter Estimates                        
+
+Variable         DF   Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  ---------  --------------  --------  --------
+Intercept         1  531.27390       208.57646      2.55    0.0184
+Age               1    2.17329         4.62885      0.47    0.6433
+

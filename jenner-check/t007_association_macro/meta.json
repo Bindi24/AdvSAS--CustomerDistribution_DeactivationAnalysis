@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_association_macro",
+  "source_file": "Bindiya_ASP_ Project SAS Codes.sas",
+  "source_blob_sha": "5143089616333699d258c0976744c17b6c5aadc3",
+  "source_commit": "16c9c11c25dfc55f20bf695b4faf7cebb5729f44",
+  "notes": "Calls the repo's own %Association macro (chi-square PROC FREQ + PROC SGPLOT bar chart) against Status vs DealerType and Status vs Province."
+}

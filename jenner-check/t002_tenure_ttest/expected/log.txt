@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA nwf
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote nwf (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Status_ActDeact
+
+
+NOTE: Read 24 rows from nwf.
+NOTE: Wrote Status_ActDeact (24 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Tenure in days for each account.
+NOTE: DATA Tenure_Days
+
+
+NOTE: Read 24 rows from Status_ActDeact.
+NOTE: Wrote Tenure_Days (24 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Tenure_Days
+
+NOTE: PROC PRINT completed: 20 observations printed, 12 variables
+NOTE: PROC MEANS
+NOTE: Output dataset Tenure_stats has 3 observations and 10 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=Tenure_stats
+
+NOTE: PROC PRINT completed: 3 observations printed, 10 variables
+NOTE: PROC TTEST data=Tenure_Days
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.

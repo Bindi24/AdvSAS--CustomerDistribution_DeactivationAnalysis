@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-20T12:29:33.102563+00:00",
+  "_captured_run_id": "r_19156fbf287d48f39bc9ac973a0b0029",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (24 lines)",
+    "NOTE: PROC TTEST statement used.",
+    "NOTE: Output dataset Tenure_stats has 3 observations and 10 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

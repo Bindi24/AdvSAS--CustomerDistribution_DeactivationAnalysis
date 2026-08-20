@@ -1,0 +1,6 @@
+                                                     Group Box Plot
+                              Comparison Between Activated and Deactivated Accounts by Age
+
+                                                   Cluster Bar Chart
+                           Comparison Between Activated and Deactivated Accounts by Province
+

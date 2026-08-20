@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA nwf
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote nwf (24 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Status_ActDeact
+
+
+NOTE: Read 24 rows from nwf.
+NOTE: Wrote Status_ActDeact (24 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Age and Province distributions of activated and deactivated customers.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Test of Normality.
+NOTE: PROC UNIVARIATE
